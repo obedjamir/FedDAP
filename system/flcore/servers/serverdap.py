@@ -51,9 +51,8 @@ class FedDAP(Server):
                 self.send_models(init=True)
 
             for client in self.clients:
-                client.id = 0:
-                    client.current_round = i
-                    client.train(adapt=False)
+                client.current_round = i
+                client.train(adapt=False)
 
             self.receive_models()
             self.aggregate_parameters()
